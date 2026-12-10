@@ -34,6 +34,14 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
+# Keep internal files out of the published site. Jekyll copies every file it
+# does not recognise, so these were being served at wordsen.com/PROJECT.md etc.
+# vercel.json is still read by Vercel from the repository root.
+exclude:
+  - PROJECT.md
+  - vercel.json
+  - Future Content
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
